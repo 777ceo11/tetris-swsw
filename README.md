@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Premium AI Tetris
 
-## Getting Started
+세 줄을 지우면 끝나는 짧은 미션형 테트리스입니다.
 
-First, run the development server:
+**바로 써 보기:** https://tetris-swsw.vercel.app
+
+![Premium AI Tetris 화면](docs/preview.webp)
+
+## 기능
+
+- 이름을 입력하고 시작해 세 줄을 지우면 미션 성공
+- 방향키로 이동과 회전, 스페이스로 즉시 하강
+- 다음 블록 미리 보기, 일시정지, 다시 시작
+- 성공하면 걸린 시간을 보여 주고 색종이 효과 재생
+- 밝은 화면과 어두운 화면 전환
+
+## 기술
+
+- Next.js 16, React 19, TypeScript
+- CSS Modules, canvas-confetti
+- Google Apps Script와 구글 시트 (랭킹 저장)
+
+## 실행
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+http://localhost:3000 에서 열립니다.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+환경 변수는 `.env.local`에 넣습니다.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| 이름 | 용도 |
+|---|---|
+| `NEXT_PUBLIC_GAS_URL` | 랭킹을 저장하고 불러오는 Apps Script 웹 앱 주소 |
 
-## Learn More
+## 현재 상태
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+게임은 정상 작동합니다. 랭킹을 저장하는 구글 시트 연결은 끊겨 있어 순위가 표시되지 않습니다.
