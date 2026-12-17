@@ -84,10 +84,6 @@ const StartScreen: React.FC<StartScreenProps> = ({ onStart }) => {
             </div>
           </div>
         </div>
-
-        <div className={styles.footer}>
-          과목명: AI코딩 | 학과: 경영학과 | 이름: 정성원
-        </div>
       </div>
   );
 };
